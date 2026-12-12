@@ -1,0 +1,1 @@
+- [Vercel monorepo roots](vercel-deployment-roots.md) — Vercel may execute from a selected artifact directory; its package-local build must create that directory’s configured output.
